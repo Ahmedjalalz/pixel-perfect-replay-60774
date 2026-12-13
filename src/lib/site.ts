@@ -1,4 +1,4 @@
-export const QUOTE_URL = "https://moving.jeltech.net/unitywasteremovals";
+export const QUOTE_URL = "https://moving.jeltech.net/unitywasteremovals/quote";
 export const PHONE_DISPLAY = "07940 771690";
 export const PHONE_TEL = "tel:07940771690";
 export const EMAIL = "darren@unitywasteremovals.co.uk";
