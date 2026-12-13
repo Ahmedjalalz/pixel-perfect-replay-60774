@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Contact details, quote URL, services list and reviews live in `src/lib/site.ts`; import from there so they stay consistent.
+- Photos are Lovable asset pointers in `src/assets/photos`, exposed via `src/lib/photos.ts`.
+- Shared layout (Header/Footer) is rendered in `__root.tsx`; service pages compose blocks from `src/components/site/ServicePage.tsx`.

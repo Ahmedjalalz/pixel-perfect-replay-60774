@@ -10,33 +10,141 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as CleaningRouteImport } from './routes/cleaning'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as GiveBackRouteImport } from './routes/give-back'
+import { Route as HoardingSupportRouteImport } from './routes/hoarding-support'
+import { Route as RemovalsRouteImport } from './routes/removals'
+import { Route as SafePlaceRouteImport } from './routes/safe-place'
+import { Route as WasteRemovalRouteImport } from './routes/waste-removal'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CleaningRoute = CleaningRouteImport.update({
+  id: '/cleaning',
+  path: '/cleaning',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GiveBackRoute = GiveBackRouteImport.update({
+  id: '/give-back',
+  path: '/give-back',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HoardingSupportRoute = HoardingSupportRouteImport.update({
+  id: '/hoarding-support',
+  path: '/hoarding-support',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RemovalsRoute = RemovalsRouteImport.update({
+  id: '/removals',
+  path: '/removals',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SafePlaceRoute = SafePlaceRouteImport.update({
+  id: '/safe-place',
+  path: '/safe-place',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WasteRemovalRoute = WasteRemovalRouteImport.update({
+  id: '/waste-removal',
+  path: '/waste-removal',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/cleaning': typeof CleaningRoute
+  '/contact': typeof ContactRoute
+  '/give-back': typeof GiveBackRoute
+  '/hoarding-support': typeof HoardingSupportRoute
+  '/removals': typeof RemovalsRoute
+  '/safe-place': typeof SafePlaceRoute
+  '/waste-removal': typeof WasteRemovalRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/cleaning': typeof CleaningRoute
+  '/contact': typeof ContactRoute
+  '/give-back': typeof GiveBackRoute
+  '/hoarding-support': typeof HoardingSupportRoute
+  '/removals': typeof RemovalsRoute
+  '/safe-place': typeof SafePlaceRoute
+  '/waste-removal': typeof WasteRemovalRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/cleaning': typeof CleaningRoute
+  '/contact': typeof ContactRoute
+  '/give-back': typeof GiveBackRoute
+  '/hoarding-support': typeof HoardingSupportRoute
+  '/removals': typeof RemovalsRoute
+  '/safe-place': typeof SafePlaceRoute
+  '/waste-removal': typeof WasteRemovalRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/about'
+    | '/cleaning'
+    | '/contact'
+    | '/give-back'
+    | '/hoarding-support'
+    | '/removals'
+    | '/safe-place'
+    | '/waste-removal'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/about'
+    | '/cleaning'
+    | '/contact'
+    | '/give-back'
+    | '/hoarding-support'
+    | '/removals'
+    | '/safe-place'
+    | '/waste-removal'
+  id:
+    | '__root__'
+    | '/'
+    | '/about'
+    | '/cleaning'
+    | '/contact'
+    | '/give-back'
+    | '/hoarding-support'
+    | '/removals'
+    | '/safe-place'
+    | '/waste-removal'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
+  CleaningRoute: typeof CleaningRoute
+  ContactRoute: typeof ContactRoute
+  GiveBackRoute: typeof GiveBackRoute
+  HoardingSupportRoute: typeof HoardingSupportRoute
+  RemovalsRoute: typeof RemovalsRoute
+  SafePlaceRoute: typeof SafePlaceRoute
+  WasteRemovalRoute: typeof WasteRemovalRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +156,75 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cleaning': {
+      id: '/cleaning'
+      path: '/cleaning'
+      fullPath: '/cleaning'
+      preLoaderRoute: typeof CleaningRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/give-back': {
+      id: '/give-back'
+      path: '/give-back'
+      fullPath: '/give-back'
+      preLoaderRoute: typeof GiveBackRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/hoarding-support': {
+      id: '/hoarding-support'
+      path: '/hoarding-support'
+      fullPath: '/hoarding-support'
+      preLoaderRoute: typeof HoardingSupportRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/removals': {
+      id: '/removals'
+      path: '/removals'
+      fullPath: '/removals'
+      preLoaderRoute: typeof RemovalsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/safe-place': {
+      id: '/safe-place'
+      path: '/safe-place'
+      fullPath: '/safe-place'
+      preLoaderRoute: typeof SafePlaceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/waste-removal': {
+      id: '/waste-removal'
+      path: '/waste-removal'
+      fullPath: '/waste-removal'
+      preLoaderRoute: typeof WasteRemovalRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
+  CleaningRoute: CleaningRoute,
+  ContactRoute: ContactRoute,
+  GiveBackRoute: GiveBackRoute,
+  HoardingSupportRoute: HoardingSupportRoute,
+  RemovalsRoute: RemovalsRoute,
+  SafePlaceRoute: SafePlaceRoute,
+  WasteRemovalRoute: WasteRemovalRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
