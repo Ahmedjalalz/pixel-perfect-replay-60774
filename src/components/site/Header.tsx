@@ -1,7 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { ChevronDown, Menu, Phone, X } from "lucide-react";
-import logo from "@/assets/unity-logo.png.asset.json";
 import { PHONE_DISPLAY, PHONE_TEL, services } from "@/lib/site";
 import { QuoteButton } from "./Buttons";
 import { cn } from "@/lib/utils";
@@ -27,7 +26,7 @@ export function Header() {
     >
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-6 px-5 lg:px-8">
         <Link to="/" className="flex shrink-0 items-center gap-3" onClick={() => setOpen(false)}>
-          <img src={logo.url} alt="Unity Waste Removals logo" width={44} height={44} className="h-11 w-11 rounded-full" />
+          <img src="/images/unity-logo.png" alt="Unity Waste Removals logo" width={44} height={44} className="h-11 w-11 rounded-full" />
           <span className="leading-tight">
             <span className="block font-display text-lg font-semibold text-navy">Unity</span>
             <span className="eyebrow block text-[0.6rem] text-slate">Waste Removals</span>

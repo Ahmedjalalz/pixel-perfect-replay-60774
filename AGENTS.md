@@ -31,5 +31,5 @@ use the editor.
 
 ## Project rules
 - Contact details, quote URL, services list and reviews live in `src/lib/site.ts`; import from there so they stay consistent.
-- Photos are Lovable asset pointers in `src/assets/photos`, exposed via `src/lib/photos.ts`.
+- Serve photos and the logo from `public/images`, with photo paths centralized in `src/lib/photos.ts`, so external hosts need no Lovable asset proxy. Keep the original asset pointers as source records.
 - Shared layout (Header/Footer) is rendered in `__root.tsx`; service pages compose blocks from `src/components/site/ServicePage.tsx`.

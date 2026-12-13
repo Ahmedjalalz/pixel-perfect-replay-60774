@@ -1,5 +1,4 @@
 import { Link } from "@tanstack/react-router";
-import logo from "@/assets/unity-logo.png.asset.json";
 import { EMAIL, PHONE_DISPLAY, PHONE_TEL, services } from "@/lib/site";
 import { CallButton, QuoteButton } from "./Buttons";
 
@@ -20,7 +19,7 @@ export function Footer() {
           </div>
           <div className="grid gap-12 pt-14 sm:grid-cols-2 lg:grid-cols-4">
             <div>
-              <img src={logo.url} alt="Unity Waste Removals logo" width={72} height={72} loading="lazy" className="h-18 w-18 rounded-full" />
+              <img src="/images/unity-logo.png" alt="Unity Waste Removals logo" width={72} height={72} loading="lazy" className="h-18 w-18 rounded-full" />
               <p className="mt-5 max-w-xs text-sm text-navy-foreground/65">
                 Your local waste & removal specialists. Fully insured, VAT registered and licensed waste carriers.
               </p>
